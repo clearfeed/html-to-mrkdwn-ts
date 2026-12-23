@@ -14,7 +14,7 @@
   },
   "homepage": "https://github.com/clearfeed/html-to-mrkdwn-ts#readme",
   "engines": {
-    "node": "22.x"
+    "node": ">=20.19.0"
   },
   "files": [
     "README.md",
